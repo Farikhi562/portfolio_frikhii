@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyek &amp; Ekosistem &mdash; Muhamad Fauzan Al Farikhi</title>
+<meta name="description" content="NEXA Tech Labs, NEXA Campus, dan proyek data & AI Muhamad Fauzan Al Farikhi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-mark">MFAF<span>&middot;</span>PORTFOLIO</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu"><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="about.html">Tentang</a></li>
+      <li><a href="experience.html">Pengalaman</a></li>
+      <li><a href="projects.html">Proyek &amp; Ekosistem</a></li>
+      <li><a href="contact.html">Kontak</a></li>
+    </ul>
+  </div>
+</header>
+<div id="navScrim"></div>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Beranda</a> / Proyek &amp; Ekosistem</div>
+      <h1 data-reveal>Three problems,<br>three builds.</h1>
+      <p class="page-lede" data-reveal>Dari SaaS yang live sampai lantai pasar di Kramat Jati &mdash; setiap proyek dimulai dari masalah yang nyata dan spesifik.</p>
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM / LOGOS -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div data-reveal>
+          <div class="eyebrow">Ekosistem</div>
+          <h2>NEXA Tech Labs<br>&amp; NEXA Campus.</h2>
+        </div>
+        <div class="section-lede" data-reveal>Dua identitas, satu misi: mengubah data mentah jadi keputusan yang bisa dipakai kampus dan UMKM.</div>
+      </div>
+
+      <div class="logo-strip" data-reveal>
+        <div class="logo-card tilt">
+          <div class="tilt-inner" style="display:flex; align-items:center; gap:20px; width:100%;">
+            <div class="logo-img-wrap"><img src="assets/logos/nexa-tech-labs.png" alt="Logo NEXA Tech Labs"></div>
+            <div>
+              <h3>NEXA Tech Labs</h3>
+              <p>Studio produk data &amp; AI yang saya dirikan bersama tim &mdash; membangun tools untuk UMKM dan mahasiswa Indonesia.</p>
+              <span class="role-pill a">Co-Founder &amp; Tech Lead</span>
+            </div>
+          </div>
+        </div>
+        <div class="logo-card tilt">
+          <div class="tilt-inner" style="display:flex; align-items:center; gap:20px; width:100%;">
+            <div class="logo-img-wrap"><img src="assets/logos/nexa-campus.jpg" alt="Logo NEXA Campus"></div>
+            <div>
+              <h3>NEXA Campus</h3>
+              <p>Produk SaaS pertama NEXA Tech Labs &mdash; manajemen deadline dan produktivitas untuk mahasiswa, live in production.</p>
+              <span class="role-pill b">Flagship Product</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <div data-reveal>
+          <div class="eyebrow">Karya Terpilih</div>
+          <h2>Selected work.</h2>
+        </div>
+      </div>
+
+      <div class="proj-grid stagger">
+        <div class="proj-card tilt" data-reveal style="--i:0;">
+          <div class="tilt-inner" style="height:100%; display:flex; flex-direction:column; gap:14px;">
+            <span class="proj-status"><span class="dot live"></span>Live in production</span>
+            <h3>NEXA Campus</h3>
+            <p>SaaS produktivitas mahasiswa yang menarik deadline yang berserakan &mdash; LMS, sistem praktikum, grup chat, dosen &mdash; ke satu dashboard yang jelas, dengan Google sign-in, Study Room, penemuan teman, dan AI-assistant sebagai fallback.</p>
+            <div class="proj-tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Gemini API</span><span>Vercel</span></div>
+            <a class="proj-link" href="https://campus.nexatechlabs.my.id" target="_blank" rel="noopener">campus.nexatechlabs.my.id &rarr;</a>
+          </div>
+        </div>
+
+        <div class="proj-card tilt" data-reveal style="--i:1;">
+          <div class="tilt-inner" style="height:100%; display:flex; flex-direction:column; gap:14px;">
+            <span class="proj-status"><span class="dot internal"></span>Academic project</span>
+            <h3>Retail Customer Intelligence Dashboard</h3>
+            <p>Membersihkan dan menganalisis data penjualan ritel untuk menemukan pola permintaan dan pergerakan stok, lalu membangun workflow forecasting Python dan menerjemahkan prediksi jadi insight perencanaan inventaris.</p>
+            <div class="proj-tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Machine Learning</span><span>React</span></div>
+          </div>
+        </div>
+
+        <div class="proj-card tilt" data-reveal style="--i:2;">
+          <div class="tilt-inner" style="height:100%; display:flex; flex-direction:column; gap:14px;">
+            <span class="proj-status"><span class="dot field"></span>Field research &rarr; system</span>
+            <h3>Business Infrastructure: NEXA Dimsum Mentai</h3>
+            <p>Memimpin riset dan rollout sistem operasional digital privat untuk UMKM F&amp;B &mdash; sistem POS dan inventaris internal yang menggantikan pencatatan manual, didukung riset lapangan harga komoditas di Pasar Induk Kramat Jati.</p>
+            <div class="proj-tags"><span>POS System</span><span>Database Design</span><span>Field Research</span><span>Reporting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTITUTIONAL AFFILIATIONS -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div data-reveal>
+          <div class="eyebrow">Afiliasi Institusi</div>
+          <h2>Kampus, organisasi,<br>&amp; program.</h2>
+        </div>
+        <div class="section-lede" data-reveal>Institusi dan komunitas yang membentuk perjalanan akademik dan kompetisi saya.</div>
+      </div>
+
+      <div class="badge-strip" data-reveal>
+        <div class="inst-badge a">
+          <div class="inst-mono">UG</div>
+          <h4>Universitas Gunadarma</h4>
+          <span>Kampus Utama</span>
+        </div>
+        <div class="inst-badge b">
+          <div class="inst-mono">HM</div>
+          <h4>Himamen Universitas Gunadarma</h4>
+          <span>Zero to Cash 2026</span>
+        </div>
+        <div class="inst-badge d">
+          <div class="inst-mono">TM1</div>
+          <h4>SMA Taman Madya 1 Jakarta</h4>
+          <span>Jenjang Menengah</span>
+        </div>
+        <div class="inst-badge c">
+          <div class="inst-mono">UD</div>
+          <h4>Universitas Dian Nuswantoro</h4>
+          <span>Tuan Rumah ICBC 2026</span>
+        </div>
+        <div class="inst-badge a">
+          <div class="inst-mono">YC</div>
+          <h4>Y Combinator</h4>
+          <span>Startup School 2026</span>
+        </div>
+        <div class="inst-badge b">
+          <div class="inst-mono">LO</div>
+          <h4>Liga Olimpiade</h4>
+          <span>Fisika &amp; Bahasa</span>
+        </div>
+      </div>
+      <p style="margin-top:18px; font-size:12.5px; color:var(--text-dim); font-family:'JetBrains Mono',monospace;">Catatan: lambang di atas adalah monogram bergaya identitas visual situs ini, karena berkas logo resmi institusi tidak tersedia untuk diunggah &mdash; hubungi saya kalau ingin saya ganti dengan logo resmi yang Anda kirimkan.</p>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding-bottom:80px;">
+    <div class="cta-band" data-reveal>
+      <h3>Tertarik kolaborasi produk data atau AI?</h3>
+      <a class="btn btn-solid" href="contact.html">Hubungi Saya &rarr;</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang</a>
+        <a href="experience.html">Pengalaman</a>
+        <a href="projects.html">Proyek</a>
+        <a href="contact.html">Kontak</a>
+      </div>
+      <span>&copy; 2026 Muhamad Fauzan Al Farikhi &middot; Built for NEXA Tech Labs. Not built with templates.</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
